@@ -2090,5 +2090,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/guns-n-roses-greatest-hits.jpg"
+    },
+    {
+        "artista": "abel-pintos",
+        "album": "veneno-y-punal",
+        "nombreArtista": "Abel Pintos",
+        "nombreAlbum": "Veneno Y Puñal",
+        "spotify": "https://open.spotify.com/intl-es/track/5JtNhXxQ4zMLdVsIPieuIY",
+        "youtube": "https://music.youtube.com/watch?v=Zd2e_FSc45Y&list=OLAK5uy_npHTIXmj0tJvK-m0x7kIY7NsqSUf7a31o",
+        "modo": "comercial",
+        "instagramArtista": "https://www.instagram.com/abelpintos?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==",
+        "tiktok": "https://www.tiktok.com/@abel.pintos.musica",
+        "facebook": "https://www.facebook.com/oficial.abelpintos/",
+        "webOficial": "https://abel.art/",
+        "portada": "img/portadas/abel-pintos-veneno-y-punal.jpeg"
     }
 ]
