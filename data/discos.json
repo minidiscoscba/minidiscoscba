@@ -2118,5 +2118,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/doja-cat-hot-pink.jpg"
+    },
+    {
+        "artista": "miley-cyrus",
+        "album": "endless-summer-vacation",
+        "nombreArtista": "Miley Cyrus",
+        "nombreAlbum": "Endless Summer Vacation",
+        "spotify": "https://open.spotify.com/intl-es/album/5DvJgsMLbaR1HmAI6VhfcQ",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lOfr3wFlxqflk-zUsndLqwqF8azRLSc18&si=ivZ9qVrF146HW2Bm&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/miley-cyrus-endless-summer-vacation.jpg"
     }
 ]
