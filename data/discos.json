@@ -2132,5 +2132,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/miley-cyrus-endless-summer-vacation.jpg"
+    },
+    {
+        "artista": "my-chemical-romance",
+        "album": "the-black-parade",
+        "nombreArtista": "My Chemical Romance",
+        "nombreAlbum": "The Black Parade",
+        "spotify": "https://open.spotify.com/intl-es/album/0FZK97MXMm5mUQ8mtudjuK",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_ne_HSgrl27Y4cfAMhcSWjbVhcafZ4wmMA&si=AqB7WmX-nm9ViAiu&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/my-chemical-romance-the-black-parade.png"
     }
 ]
