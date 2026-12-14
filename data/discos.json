@@ -2188,5 +2188,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/lali-soy.jpg"
+    },
+    {
+        "artista": "backstreet-boys",
+        "album": "millennium-2-0",
+        "nombreArtista": "Backstreet Boys",
+        "nombreAlbum": "Millennium 2.0",
+        "spotify": "https://open.spotify.com/intl-es/album/3SF8AL4ixgmeeqYg7iMTfW",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_nAPURnwzdLxPYt9bFv5t_qec_JNOfnQhY&si=bwG62iV1y8LB4qeX&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/backstreet-boys-millennium-2-0.jpg"
     }
 ]
