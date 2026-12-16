@@ -2216,5 +2216,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/xuxa-xuxa.jpg"
+    },
+    {
+        "artista": "abba",
+        "album": "arrival",
+        "nombreArtista": "ABBA",
+        "nombreAlbum": "Arrival",
+        "spotify": "https://open.spotify.com/intl-es/album/1V6a99EbTTIegOhWoPxYI9",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lTlswkE7FLki8tCzkbgFlwGd4h5S9w-ps&si=inLkS2LjVPyWwpU5&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/abba-arrival.jpg"
     }
 ]
