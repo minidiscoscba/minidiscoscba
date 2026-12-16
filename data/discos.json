@@ -2202,5 +2202,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/backstreet-boys-millennium-2-0.jpg"
+    },
+    {
+        "artista": "xuxa",
+        "album": "xuxa",
+        "nombreArtista": "Xuxa",
+        "nombreAlbum": "XUXA",
+        "spotify": "https://open.spotify.com/intl-es/album/46FmUNWIlYCuXXTIoFGSNi",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lhWTLNm6pRwrgD1DNaoFN8NQdGiq9FPP4&si=RqGWnactm1kM0V50&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/xuxa-xuxa.jpg"
     }
 ]
