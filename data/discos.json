@@ -2230,5 +2230,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/abba-arrival.jpg"
+    },
+    {
+        "artista": "diego-topa",
+        "album": "canta-junto-a-mi",
+        "nombreArtista": "Diego Topa",
+        "nombreAlbum": "Canta junto a mi",
+        "spotify": "https://open.spotify.com/album/0p0VjpliXbW0h0qAZN7HFb",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_k1UO0XvTRNrC2GFvmkP-YcCnXc8v2M2AA&si=URWF_tURvDnt-Xm_&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/diego-topa-canta-junto-a-mi.jpg"
     }
 ]
