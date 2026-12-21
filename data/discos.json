@@ -2272,5 +2272,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/diego-topa-el-show-de-topa.jpg"
+    },
+    {
+        "artista": "diego-topa",
+        "album": "el-viajero",
+        "nombreArtista": "Diego Topa",
+        "nombreAlbum": "El Viajero",
+        "spotify": "https://open.spotify.com/album/5fAU3mI0y4aqNIZKWDppK6",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_nyFFZlTglagvUQ2pyDczdaIEVOGxvidpM&si=vakfsuHcPhg2tJ1h&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/diego-topa-el-viajero.jpg"
     }
 ]
