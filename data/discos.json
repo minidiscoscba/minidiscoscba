@@ -2258,5 +2258,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/diego-topa-un-mundo-de-colores.jpg"
+    },
+    {
+        "artista": "diego-topa",
+        "album": "el-show-de-topa",
+        "nombreArtista": "Diego Topa",
+        "nombreAlbum": "El Show de Topa",
+        "spotify": "https://open.spotify.com/album/5T1FyCq22aYAbGWqpDF4bP",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_ktlEbmziFSg6bMtbCOnRVatisjzFr9Q1w&si=VRNGMqaQrCfcSDEf&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/diego-topa-el-show-de-topa.jpg"
     }
 ]
