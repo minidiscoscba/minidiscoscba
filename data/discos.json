@@ -2356,5 +2356,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/alejandro-sanz-paraiso-express.jpg"
+    },
+    {
+        "artista": "jean-carlos",
+        "album": "los-exitos",
+        "nombreArtista": "Jean Carlos",
+        "nombreAlbum": "Los Éxitos",
+        "spotify": "https://open.spotify.com/intl-es/album/3eMq0DA4qKleBQ7Hit7qJW",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lwY60rD2KWawQEQbhuKJLpb9lswt5r2gU&si=R0wb1jv-i8AjU6Qt&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/jean-carlos-los-exitos.jpg"
     }
 ]
