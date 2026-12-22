@@ -2328,5 +2328,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/alejandro-sanz-y-ahora-que.webp"
+    },
+    {
+        "artista": "alejandro-sanz",
+        "album": "sirope",
+        "nombreArtista": "Alejandro Sanz",
+        "nombreAlbum": "Sirope",
+        "spotify": "https://open.spotify.com/album/3yLDXQ4DGUeDmaWxQTdbhc",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kF8Z76Pcgyl1bovV_pOdXH6L5_e5lEw-c&si=VX7546kuIpGYvqWj&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/alejandro-sanz-sirope.jpg"
     }
 ]
