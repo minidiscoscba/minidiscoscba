@@ -2342,5 +2342,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/alejandro-sanz-sirope.jpg"
+    },
+    {
+        "artista": "alejandro-sanz",
+        "album": "paraiso-express",
+        "nombreArtista": "Alejandro Sanz",
+        "nombreAlbum": "Paraíso Express",
+        "spotify": "https://open.spotify.com/album/0WSmZjtSlfaMoJjrhj7R7z",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_nOkc3Mt8_GAt4duDksKfxiC4Tj6mYio4U&si=Ei0wYiKUDcXvBxzr&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/alejandro-sanz-paraiso-express.jpg"
     }
 ]
