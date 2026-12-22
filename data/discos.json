@@ -2314,5 +2314,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/diego-topa-topate-con-topa.jpg"
+    },
+    {
+        "artista": "alejandro-sanz",
+        "album": "y-ahora-que",
+        "nombreArtista": "Alejandro Sanz",
+        "nombreAlbum": "¿Y ahora qué +?",
+        "spotify": "https://open.spotify.com/intl-es/album/2oBvsAEB09BYyv3Dnzn2Lb",
+        "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kvU5F9WZz5dpxVd1Ce1LGVQpc4YK9Wmn4&si=I15HjsOSfAw-xQMn&drli=1",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/alejandro-sanz-y-ahora-que.webp"
     }
 ]
