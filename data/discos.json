@@ -2370,5 +2370,19 @@
         "facebook": "",
         "webOficial": "",
         "portada": "img/portadas/jean-carlos-los-exitos.jpg"
+    },
+    {
+        "artista": "diego-topa",
+        "album": "a-cantar-con-topa-vol-1",
+        "nombreArtista": "Diego Topa",
+        "nombreAlbum": "A Cantar con Topa Vol. 1",
+        "spotify": "https://open.spotify.com/intl-es/album/2wwA27Wj67BzjhiFykoqmP",
+        "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_kvsO0soGxmp2I0hISxkCo6CKrxk1t_8g0",
+        "modo": "habitual",
+        "instagramArtista": "",
+        "tiktok": "",
+        "facebook": "",
+        "webOficial": "",
+        "portada": "img/portadas/diego-topa-a-cantar-con-topa-vol-1.png"
     }
 ]
